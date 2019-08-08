@@ -89,5 +89,5 @@ For more information on AWS public datasets: http://docs.aws.amazon.com/AWSEC2/l
 Also Note AWS S3 endpoints and supported signatures: http://docs.aws.amazon.com/general/latest/gr/rande.html#s3_region
  
 
-
+**Javadocs available at: https://ari99.github.io/sy-s3/index.html**
 

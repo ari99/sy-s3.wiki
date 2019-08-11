@@ -77,7 +77,7 @@ heavily altered.
 
 **To run and test you can use:**
 
-Scality (zenko) s3 for local development, see document in "other" directory.
+Scality (zenko) s3 for local development, see document in Wiki.
 
 Or one of the large public datasets: https://aws.amazon.com/public-datasets/
 
